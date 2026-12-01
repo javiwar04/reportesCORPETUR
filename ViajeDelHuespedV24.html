@@ -659,7 +659,7 @@ function pdic(){var X=D.dic,XE=X.eco,S=X.seg,chm={};S.ch.forEach(function(c){chm
   var mixes=Object.keys(S.hot).filter(function(h){return h!=="Petén Express";}).map(function(h){var x=S.hot[h];return '<div class="stack-wrap"><div class="stack-lab">'+h+' · '+N(x.rn)+' noches · agencias '+x.ch.Agencias.novMix+'% en nov → '+x.ch.Agencias.mix+'%</div>'+stack(CHO.map(function(c){var q=x.ch[c];return {name:c,pct:q?q.mix:0,color:CC[c]};}),22)+'</div>';}).join("")+chLegend();
   var g=function(h){return hotOf(X.hot,h);},hp=g("Hotel Petén"),ct=g("Casa Turquesa"),cdl=g("Casona del Lago"),cz=g("Casazul"),pe=g("Petén Express"),vdl=g("Villa del Lago");
   var ag=S.segs.filter(function(s){return s.name==="Agencia General";})[0],bk=S.segs.filter(function(s){return s.name==="Booking.com";})[0],gp=S.segs.filter(function(s){return s.name==="Gap Adventures Inc";})[0];
-  return secHead('pdic',9,'Arranque de diciembre',"en libros al 1 dic",'Cómo arranca diciembre: habitaciones ya vendidas al 1 de diciembre contra el inventario del mes, comparado con cómo arrancó noviembre (2 nov). Es la línea base para medir diciembre semana a semana.')+
+  return secHead('pdic','★','Arranque de diciembre',"en libros al 1 dic",'Cómo arranca diciembre: habitaciones ya vendidas al 1 de diciembre contra el inventario del mes, comparado con cómo arrancó noviembre (2 nov). Es la línea base para medir diciembre semana a semana.')+
    '<div class="kpis">'+kpi(N(XE.otb),'','Habitaciones en libros','de '+N(XE.tot)+' disponibles · 6 hoteles','flat')+kpi(XE.occ,'%','Ocupación en libros','noviembre arrancó en '+XE.novBaseOcc+'%','down')+kpi(SG(XE.vsNovStart),'','Contra el arranque de noviembre','nov al 2 nov: '+N(XE.novBase),'down')+kpi(N(XE.otb/XE.novMetaRef*100,1),'%','De una meta de 140 por día','referencia: meta de nov × 31 = '+N(XE.novMetaRef),'flat')+kpi(Q(XE.adr),'','ADR en libros','noviembre cerró en '+Q(OE.adr),'down')+'</div>'+
    card('Diciembre por hotel','en libros al 1 dic · contra el arranque de noviembre',tbl(['Hotel','Disponibles','En libros','Ocupación','Nov al 2 nov','vs arranque nov','Nov cerró','ADR dic','vs ADR nov'],rows,
      '<tr class="eco"><td class="l">Ecosistema (sin Express)</td><td>'+N(XE.tot)+'</td><td>'+N(XE.otb)+'</td><td>'+XE.occ+'%</td><td>'+N(XE.novBase)+' <span class="mut">('+XE.novBaseOcc+'%)</span></td><td class="neg">'+SG(XE.vsNovStart)+'</td><td>'+N(XE.novFinal)+'</td><td>'+Q(XE.adr)+'</td><td class="'+cls(XE.adr-OE.adr)+'">'+SG(XE.adr-OE.adr)+'</td></tr>')+
@@ -674,10 +674,10 @@ function pdic(){var X=D.dic,XE=X.eco,S=X.seg,chm={};S.ch.forEach(function(c){chm
 }
 
 /* build report */
-document.getElementById("sheet").innerHTML = resumen()+p1()+pbol()+p2()+pverd()+p3()+p4()+p5()+p6()+pdic();
+document.getElementById("sheet").innerHTML = resumen()+pdic()+p1()+pbol()+p2()+pverd()+p3()+p4()+p5()+p6();
 /* road stops */
 (function(){var path=document.getElementById("roadpath");var L=path.getTotalLength();var g=document.getElementById("stops");
-  var labels=["SEGMENTOS","BOLETOS","OCUPACIÓN","VERDURAS","RESTAURANTES","TOURS","EVENTOS","WEB","DICIEMBRE"];var ids=["p1","pbol","p2","pverd","p3","p4","p5","p6","pdic"];
+  var labels=["DICIEMBRE","SEGMENTOS","BOLETOS","OCUPACIÓN","VERDURAS","RESTAURANTES","TOURS","EVENTOS","WEB"];var ids=["pdic","p1","pbol","p2","pverd","p3","p4","p5","p6"];
   var n=labels.length;
   labels.forEach(function(lab,i){var f=0.02+i*(0.955/(n-1));var pt=path.getPointAtLength(L*f);var above=(i%2===0);var ly=above?pt.y-22:pt.y+30;var last=i===n-1;
     var node=document.createElementNS("http://www.w3.org/2000/svg","g");node.setAttribute("class","stop-node");node.setAttribute("data-target",ids[i]);

@@ -118,6 +118,9 @@
       <li><a href="#diciembre">Perspectiva de diciembre</a></li>
       <li><a href="#inventario">Análisis de inventario</a></li>
       <li><a href="#reab">Reabastecimiento</a></li>
+      <li><a href="#traslados">Traslados entre hoteles</a></li>
+      <li><a href="#criticos">Productos críticos</a></li>
+      <li><a href="#despacho">Lista de movimientos</a></li>
       <li><a href="#baja">Baja rotación / sobreinventario</a></li>
       <li><a href="#conclusiones">Conclusiones</a></li>
       <li><a href="#metodologia">Metodología y notas de datos</a></li>
@@ -140,7 +143,7 @@
       <li><b>El pronóstico acertó:</b> la semana pasada se proyectó un cierre de ~Q77,700; el real fue Q75,820, una diferencia de menos del 3%. El método de proyección quedó validado.</li>
       <li><b>Crecimiento en toda la red:</b> los siete hoteles crecieron frente a octubre. <b>El Mesón</b> cerró la recuperación del trimestre y <b>Casona de la Isla</b> dio el gran salto del mes (Q15,285), quedando a un paso de Casona del Lago.</li>
       <li><b>📊 Días de mayor flujo:</b> el <b>domingo es el día más fuerte</b> (Q3,159/día en promedio), seguido de viernes y sábado. El fin de semana (vie–dom) concentra la venta; lunes y martes son los más flojos. Útil para programar personal y promociones.</li>
-      <li><b>Inventario resuelto para diciembre:</b> <b>se repuso el Imán</b> (de 15 a 104, alerta atendida) y llegó un <b>restock grande de camisas</b> (574 en hoteles). Todos los puntos quedaron bien surtidos para la temporada alta. <b>COC sigue en 0</b> — único pendiente estructural.</li>
+      <li><b>Inventario — se resolvió el Imán, pero camisa a ajustar:</b> <b>se repuso el Imán</b> (de 15 a 104, alerta atendida). En camisas hay <b>287 en hoteles</b> (tras depurar un doble-conteo del archivo): <b>Casona del Lago y Casa Turquesa quedan ajustados para diciembre</b> y requieren traslado. <b>COC sigue en 0</b> — pendiente estructural.</li>
       <li><b>Promociones:</b> <b>20 promos 2x1, 33 camisas, Q4,125 — todas en Casona del Lago.</b></li>
       <li><b>Acciones de la semana:</b> (1) reponer reserva de camisa en COC; (2) aprovechar el inventario cargado para empujar ventas de diciembre, sobre todo fin de semana; (3) sin otras compras urgentes.</li>
     </ul>
@@ -343,7 +346,7 @@
 <section id="diciembre">
   <h2 class="sec foremes"><span class="ico">🎄</span>Perspectiva de diciembre</h2>
   <p class="sec-desc">Qué esperar del mes que arranca y cómo mediremos el desempeño hacia adelante.</p>
-  <div class="callout fore"><b>Qué esperar:</b> diciembre es temporada alta (fiestas, vacaciones). Con los hoteles bien surtidos de camisa (574 unidades) e Imán repuesto, la red está lista para sostener —o superar— el ritmo de noviembre. El foco debe estar en <b>empujar ventas los fines de semana</b> (donde está el flujo) y en <b>reponer la reserva de COC</b> para no quedar sin respaldo central si algún punto rota más rápido de lo previsto.</div>
+  <div class="callout fore"><b>Qué esperar:</b> diciembre es temporada alta (fiestas, vacaciones) y la red puede sostener —o superar— el ritmo de noviembre. El Imán ya está repuesto, pero en camisa hay que <b>rebalancear hacia Casona del Lago y Casa Turquesa</b> (ver Traslados) para que los líderes no se queden cortos. El foco: <b>empujar ventas los fines de semana</b> (donde está el flujo), tener la camisa posicionada antes del viernes y <b>reponer la reserva de COC</b>.</div>
   <div class="callout info"><b>Medición hacia adelante:</b> por ahora no fijamos una meta numérica, porque sin un año de historia cualquier objetivo sería arbitrario y la base cambia demasiado mes a mes. <b>El plan es medir el crecimiento contra el mismo mes del año anterior</b> (por ejemplo, +10% interanual) en cuanto tengamos los 12 meses de referencia. Mientras tanto, el seguimiento se hace contra el <b>promedio del año</b> (Q49,700) y la tendencia mensual.</div>
 </section>
 
@@ -351,44 +354,144 @@
 <section id="inventario">
   <h2 class="sec"><span class="ico">📦</span>Análisis de inventario actual</h2>
   <p class="sec-desc">Estado de la bodega central COC y de los hoteles (conteo físico al 01-12). Fuente: Seven Suite (módulo de Inventarios).</p>
-  <div class="callout info"><b>✅ Las dos alertas previas, resueltas.</b> Se <b>repuso el Imán</b> (de 15 a 104 en la red, bien distribuido) y llegó un <b>restock grande de camisas</b> (hoteles de 313 a 574). Todos los puntos quedaron bien surtidos para diciembre. <b>COC sigue en 0 de camisa</b> — el único pendiente estructural.</div>
+  <div class="callout info"><b>✅ Imán repuesto.</b> Se compró Imán (de 15 a 104 en la red, bien distribuido) — la alerta de quiebre quedó atendida. También entró un restock de camisas. <b>COC sigue en 0 de camisa</b> — pendiente estructural.</div>
+  <div class="callout warn"><b>⚠ Corrección de conteo.</b> El archivo trae <b>filas de subtotal ocultas</b> (en T-Shirt, Crop Top y Sudadera) que, de sumarse, duplican esas existencias. Depurándolas, el total real de camisas en hoteles es <b>287</b> (no 574). Las cifras de abajo ya están corregidas. Conviene revisar esas filas en Seven Suite para que no distorsionen el conteo.</div>
   <div class="tbl-scroll">
     <table>
       <thead><tr><th>Producto</th><th class="num">COC</th><th class="num">Total hoteles</th><th class="num">Nov vendido</th><th>Lectura</th></tr></thead>
       <tbody>
-        <tr><td>T-Shirt (todos los colores)</td><td class="num">0</td><td class="num">574</td><td class="num">206</td><td>Restock fuerte; listos para diciembre.</td></tr>
+        <tr><td>T-Shirt (todos los colores)</td><td class="num">0</td><td class="num">287</td><td class="num">206</td><td>⚠ Dos líderes quedan ajustados para diciembre.</td></tr>
         <tr><td>Bolsa Mediana (Normal)</td><td class="num">0</td><td class="num">163</td><td class="num">26</td><td>Sobreinventario.</td></tr>
         <tr><td>Gorra</td><td class="num">2</td><td class="num">157</td><td class="num">38</td><td>Sobreinventario; buena venta.</td></tr>
-        <tr><td>Crop Top</td><td class="num">0</td><td class="num">116</td><td class="num">18</td><td>Stock alto.</td></tr>
         <tr><td>Imán</td><td class="num">0</td><td class="num">104</td><td class="num">24</td><td>✅ Repuesto y bien distribuido.</td></tr>
         <tr><td>Lentes de Sol</td><td class="num">0</td><td class="num">103</td><td class="num">22</td><td>Solo en 3 hoteles.</td></tr>
         <tr><td>Bolsa Doblable</td><td class="num">0</td><td class="num">91</td><td class="num">17</td><td>Buena salida.</td></tr>
-        <tr><td>Sudadera con capucha (nuevo)</td><td class="num">0</td><td class="num">68</td><td class="num">5</td><td>Stock alto para el frío.</td></tr>
+        <tr><td>Crop Top</td><td class="num">0</td><td class="num">58</td><td class="num">18</td><td>Stock medio (cifra corregida).</td></tr>
         <tr><td>Sombrero</td><td class="num">0</td><td class="num">50</td><td class="num">25</td><td>Buena venta; stock medio.</td></tr>
+        <tr><td>TAGS Jaguar</td><td class="num">0</td><td class="num">50</td><td class="num">—</td><td>Stock alto; poca rotación.</td></tr>
         <tr><td>Bolsa Redonda (Circular)</td><td class="num">0</td><td class="num">44</td><td class="num">7</td><td>Suficiente.</td></tr>
+        <tr><td>Sudadera con capucha (nuevo)</td><td class="num">0</td><td class="num">34</td><td class="num">5</td><td>Stock medio (cifra corregida); frío.</td></tr>
+        <tr><td>Crew Neck (nuevo)</td><td class="num">0</td><td class="num">17</td><td class="num">13</td><td>Buena salida; stock ajustándose.</td></tr>
         <tr><td>libros ABC</td><td class="num">3</td><td class="num">16</td><td class="num">—</td><td>Reserva central mínima.</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="callout info"><b>Cobertura de T-Shirt por hotel (ritmo nov):</b> Casona del Lago 6.5 sem · Casa Turquesa 7.9 · El Mesón 8.8 · Casona de la Isla 14.3 · Petén 17.1 · Villa 21.2 · Casazul 33.2. <b>Todos holgados</b> — el restock cubrió de sobra la temporada. Ningún traslado necesario.</div>
+  <h3 class="sub">Cobertura de T-Shirt por hotel</h3>
+  <div class="tbl-scroll">
+    <table>
+      <thead><tr><th>Hotel</th><th class="num">Stock</th><th class="num">Venta/sem (nov)</th><th class="num">Semanas cobertura</th><th>Estado (dic ≈ 4.3 sem)</th></tr></thead>
+      <tbody>
+        <tr><td>Casona del Lago</td><td class="num">45</td><td class="num">13.8</td><td class="num">3.3</td><td><span class="badge b-alta">Ajustado</span></td></tr>
+        <tr><td>Casa Turquesa</td><td class="num">25</td><td class="num">6.3</td><td class="num">4.0</td><td><span class="badge b-alta">Ajustado</span></td></tr>
+        <tr><td>El Mesón</td><td class="num">39</td><td class="num">8.9</td><td class="num">4.4</td><td><span class="badge b-media">Al límite</span></td></tr>
+        <tr><td>Casona de la Isla</td><td class="num">50</td><td class="num">7.0</td><td class="num">7.1</td><td><span class="badge b-up">Holgado</span></td></tr>
+        <tr><td>Hotel Petén</td><td class="num">50</td><td class="num">5.8</td><td class="num">8.6</td><td><span class="badge b-up">Holgado</span></td></tr>
+        <tr><td>Villa del Lago</td><td class="num">47</td><td class="num">4.4</td><td class="num">10.6</td><td><span class="badge b-up">Holgado</span></td></tr>
+        <tr><td>Casazul</td><td class="num">31</td><td class="num">1.9</td><td class="num">16.6</td><td><span class="badge b-up">Muy holgado</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout warn"><b>Lectura:</b> con el conteo corregido, <b>Casona del Lago (3.3 sem) y Casa Turquesa (4.0 sem) no alcanzan a cubrir diciembre completo</b> (la temporada alta y sin reserva en COC). El Mesón queda al límite. En cambio Casazul, Villa y Petén tienen mucho stock parado — <b>es un caso claro de rebalanceo entre hoteles</b>.</div>
 </section>
 
 <!-- ============ REABASTECIMIENTO ============ -->
 <section id="reab">
   <h2 class="sec"><span class="ico">🚚</span>Recomendaciones de reabastecimiento</h2>
-  <p class="sec-desc">Semana tranquila en abastecimiento: lo urgente ya se resolvió.</p>
+  <p class="sec-desc">Rebalancear camisa hacia los líderes antes del fin de semana y reponer la reserva de COC.</p>
   <div class="tbl-scroll">
     <table>
       <thead><tr><th>Prioridad</th><th>Acción</th><th>Producto</th><th>Detalle</th><th>Motivo</th></tr></thead>
       <tbody>
-        <tr><td><span class="badge b-media">PENDIENTE</span></td><td>Reponer reserva central</td><td>T-Shirt → COC</td><td>Que la próxima producción deje stock en COC.</td><td>COC lleva semanas en cero; falta respaldo central para diciembre.</td></tr>
+        <tr><td><span class="badge b-alta">ALTA</span></td><td>Traslado entre hoteles</td><td>T-Shirt → C. del Lago y Turquesa</td><td>~24 camisas desde Villa y Casazul (ver Traslados).</td><td>Los dos líderes no cubren diciembre (3.3 y 4.0 sem).</td></tr>
+        <tr><td><span class="badge b-media">MEDIA</span></td><td>Reponer reserva central</td><td>T-Shirt → COC</td><td>Que la próxima producción deje stock en COC.</td><td>COC lleva semanas en cero; sin respaldo si algún punto se dispara.</td></tr>
         <tr><td><span class="badge b-up">RESUELTO</span></td><td>Compra completada</td><td>Imán</td><td>Repuesto de 15 a 104. ✅</td><td>La alerta de quiebre quedó atendida.</td></tr>
-        <tr><td><span class="badge b-baja">SIN ACCIÓN</span></td><td>Traslados</td><td>T-Shirt</td><td>No se requieren.</td><td>Todos los hoteles con 6.5+ semanas tras el restock.</td></tr>
-        <tr><td><span class="badge b-nore">NO REABASTECER</span></td><td>Suspender compra</td><td>Bolsas, gorras, crop top</td><td>Stock para meses.</td><td>Sobreinventario persistente.</td></tr>
+        <tr><td><span class="badge b-nore">NO REABASTECER</span></td><td>Suspender compra</td><td>Bolsas, gorras, crop top, sombreros</td><td>Stock para meses.</td><td>Sobreinventario persistente.</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="callout info"><b>Único pendiente:</b> dejar reserva de camisa en COC con la próxima producción. Por lo demás, el inventario está listo para la temporada alta de diciembre.</div>
+</section>
+
+<!-- ============ TRASLADOS ============ -->
+<section id="traslados">
+  <h2 class="sec"><span class="ico">🔄</span>Recomendaciones de traslado entre hoteles</h2>
+  <p class="sec-desc">Mover camisa de los hoteles con exceso hacia los dos líderes ajustados, antes del fin de semana (días de mayor flujo).</p>
+  <div class="despacho">
+    <div class="head">🌿 Villa del Lago → Casona del Lago &nbsp;·&nbsp; T-Shirt &nbsp;·&nbsp; <span class="badge b-alta">PRIORIDAD ALTA</span> &nbsp; Total: 14</div>
+    <div class="tbl-scroll" style="margin:0;box-shadow:none">
+      <table>
+        <thead><tr><th>Color de camisa</th><th>Tallas a mover</th><th class="num">Subtotal</th></tr></thead>
+        <tbody>
+          <tr><td>Verde</td><td>M ×1, L ×1, XL ×1</td><td class="num">3</td></tr>
+          <tr><td>Blanco con verde</td><td>S ×1, L ×1, XL ×1</td><td class="num">3</td></tr>
+          <tr><td>Gris Dos Jaguares</td><td>M ×1, L ×1</td><td class="num">2</td></tr>
+          <tr><td>Isla Flores</td><td>L ×1, XL ×1</td><td class="num">2</td></tr>
+          <tr><td>Gris Flor</td><td>L ×1, XL ×1</td><td class="num">2</td></tr>
+          <tr><td>Negro tikal</td><td>XL ×1</td><td class="num">1</td></tr>
+          <tr><td>Beige Jaguar</td><td>L ×1</td><td class="num">1</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="2">Total (Villa queda ~33, ~7.5 sem; Casona del Lago sube a ~59, ~4.3 sem)</td><td class="num">14</td></tr></tfoot>
+      </table>
+    </div>
+  </div>
+  <div class="despacho">
+    <div class="head">🌿 Casazul → Casa Turquesa &nbsp;·&nbsp; T-Shirt &nbsp;·&nbsp; <span class="badge b-alta">PRIORIDAD ALTA</span> &nbsp; Total: 10</div>
+    <div class="tbl-scroll" style="margin:0;box-shadow:none">
+      <table>
+        <thead><tr><th>Color de camisa</th><th>Tallas a mover</th><th class="num">Subtotal</th></tr></thead>
+        <tbody>
+          <tr><td>Verde</td><td>M ×1, L ×1</td><td class="num">2</td></tr>
+          <tr><td>Azul</td><td>L ×1, XL ×1</td><td class="num">2</td></tr>
+          <tr><td>Blanco con verde</td><td>M ×1, L ×1</td><td class="num">2</td></tr>
+          <tr><td>Negro tikal</td><td>XL ×1</td><td class="num">1</td></tr>
+          <tr><td>Gris Flor</td><td>XL ×1</td><td class="num">1</td></tr>
+          <tr><td>Isla Flores</td><td>L ×1</td><td class="num">1</td></tr>
+          <tr><td>Azul Letras</td><td>M ×1</td><td class="num">1</td></tr>
+        </tbody>
+        <tfoot><tr><td colspan="2">Total (Casazul queda ~21, ~11 sem; Casa Turquesa sube a ~35, ~5.6 sem)</td><td class="num">10</td></tr></tfoot>
+      </table>
+    </div>
+  </div>
+  <div class="callout info"><b>Resultado:</b> los dos líderes quedan cubiertos para diciembre sin dejar corto a nadie — Villa y Casazul tienen stock de sobra (10–16 semanas). <b>El Mesón (4.4 sem) queda al límite:</b> si diciembre sostiene el ritmo de noviembre, conviene reforzarlo a media semana con ~8 camisas desde Petén (que tiene 8.6 sem). Se revisará en el próximo corte.</div>
+</section>
+
+<!-- ============ PRODUCTOS CRÍTICOS ============ -->
+<section id="criticos">
+  <h2 class="sec"><span class="ico">🚨</span>Productos críticos</h2>
+  <p class="sec-desc">Elementos que requieren decisión en el corto plazo.</p>
+  <div class="tbl-scroll">
+    <table>
+      <thead><tr><th>Producto / tema</th><th>Dónde</th><th>Situación</th><th>Acción recomendada</th></tr></thead>
+      <tbody>
+        <tr><td>T-Shirt</td><td>Casona del Lago, Casa Turquesa</td><td>Cobertura por debajo de diciembre (3.3 y 4.0 sem).</td><td>Trasladar ~24 desde Villa y Casazul.</td></tr>
+        <tr><td>T-Shirt</td><td>El Mesón</td><td>Al límite (4.4 sem).</td><td>Vigilar; reforzar a media semana si sigue el ritmo.</td></tr>
+        <tr><td>Reserva central</td><td>COC</td><td>Sin stock de respaldo (0 camisa) en plena temporada alta.</td><td>Reponer COC en la próxima producción.</td></tr>
+        <tr><td>Conteo de inventario</td><td>Seven Suite</td><td>Filas de subtotal ocultas duplican T-Shirt, Crop Top y Sudadera.</td><td>Depurar esas filas para que el conteo no se distorsione.</td></tr>
+        <tr><td>Isla Flores (dato)</td><td>Inventario</td><td>Color con "Total Físico" inconsistente (persistente).</td><td>Corregir el conteo del color.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ LISTA DE MOVIMIENTOS ============ -->
+<section id="despacho">
+  <h2 class="sec"><span class="ico">✅</span>Lista de movimientos de la semana</h2>
+  <p class="sec-desc">Resumen operativo para bodega y coordinación de traslados.</p>
+  <div class="despacho">
+    <div class="head">🌿 Movimientos — semana del 01–02 dic</div>
+    <div class="tbl-scroll" style="margin:0;box-shadow:none">
+      <table>
+        <thead><tr><th>Tipo</th><th>Producto</th><th>Origen → Destino</th><th class="num">Cant.</th><th>Prioridad</th></tr></thead>
+        <tbody>
+          <tr><td>Traslado</td><td>T-Shirt (surtido)</td><td>Villa → Casona del Lago</td><td class="num">14</td><td><span class="badge b-alta">ALTA</span></td></tr>
+          <tr><td>Traslado</td><td>T-Shirt (surtido)</td><td>Casazul → Casa Turquesa</td><td class="num">10</td><td><span class="badge b-alta">ALTA</span></td></tr>
+          <tr><td>Traslado (en reserva)</td><td>T-Shirt (surtido)</td><td>Petén → El Mesón</td><td class="num">~8</td><td><span class="badge b-media">SI SIGUE EL RITMO</span></td></tr>
+          <tr><td>Producción / compra</td><td>T-Shirt</td><td>→ COC (reserva)</td><td class="num">—</td><td><span class="badge b-media">MEDIA</span></td></tr>
+          <tr><td>Accesorios</td><td>Bolsas · gorras · crop top</td><td>—</td><td class="num">—</td><td><span class="badge b-nore">SUSPENDER</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="callout info">Clave: mover <b>24 camisas</b> hacia Casona del Lago y Casa Turquesa <b>antes del fin de semana</b> (días de mayor flujo), y dejar reserva de camisa en COC con la próxima producción.</div>
 </section>
 
 <!-- ============ BAJA ROTACIÓN ============ -->
@@ -401,9 +504,10 @@
       <tbody>
         <tr><td>Bolsa Mediana (Normal)</td><td class="num">163</td><td class="num">26</td><td><span class="badge b-nore">NO REABASTECER</span> Combo con camisa.</td></tr>
         <tr><td>Gorra</td><td class="num">157</td><td class="num">38</td><td><span class="badge b-nore">NO COMPRAR MÁS</span> Buena venta pero stock para meses.</td></tr>
-        <tr><td>Crop Top</td><td class="num">116</td><td class="num">18</td><td><span class="badge b-nore">NO REABASTECER</span> Stock alto.</td></tr>
         <tr><td>Bolsa Doblable</td><td class="num">91</td><td class="num">17</td><td><span class="badge b-baja">MONITOREAR</span> Buena salida; aún con stock.</td></tr>
-        <tr><td>Sudadera con capucha (nuevo)</td><td class="num">68</td><td class="num">5</td><td><span class="badge b-baja">MONITOREAR</span> Empujar con el frío de diciembre.</td></tr>
+        <tr><td>Crop Top</td><td class="num">58</td><td class="num">18</td><td><span class="badge b-baja">MONITOREAR</span> Stock medio (cifra corregida).</td></tr>
+        <tr><td>TAGS Jaguar</td><td class="num">50</td><td class="num">—</td><td><span class="badge b-nore">NO COMPRAR MÁS</span> Poca rotación.</td></tr>
+        <tr><td>Sombrero</td><td class="num">50</td><td class="num">25</td><td><span class="badge b-baja">MONITOREAR</span> Buena venta; stock medio.</td></tr>
       </tbody>
     </table>
   </div>
@@ -429,9 +533,9 @@
       </ul>
     </div>
     <div class="card">
-      <b style="color:var(--selva)">📦 Inventario listo</b>
+      <b style="color:var(--selva)">📦 Inventario</b>
       <ul class="tx">
-        <li><b>Imán repuesto</b> y camisa cargada (574) — temporada cubierta.</li>
+        <li><b>Imán repuesto.</b> En camisa, rebalancear ~24 a Casona del Lago y Casa Turquesa (quedaron ajustados).</li>
         <li><b>Pendiente:</b> reponer reserva de camisa en COC.</li>
       </ul>
     </div>
@@ -455,7 +559,7 @@
       <li><b>Ventas:</b> en tickets multilínea se completan Fecha/Ticket/Sede hacia abajo; los tickets PROMO se identifican antes para no asignarles un hotel equivocado.</li>
       <li><b>Flujo por día:</b> se promedia el ingreso de cada día de la semana sobre las fechas de noviembre en que cayó ese día (4–5 por día), para comparar en igualdad de condiciones.</li>
       <li><b>Referencia de desempeño:</b> por ahora el seguimiento se hace contra el promedio del año y la tendencia mensual. No se fija una meta numérica hasta contar con datos del año anterior para medir crecimiento interanual.</li>
-      <li><b>Inventario:</b> totales por suma celda por celda de las ocho ubicaciones. No se usa "Total Físico" (falla en 34 filas y en el color Isla Flores); validado contra las 77 filas donde sí opera.</li>
+      <li><b>Inventario:</b> totales por suma celda por celda de las ocho ubicaciones, <b>excluyendo filas de subtotal ocultas</b> (en T-Shirt, Crop Top y Sudadera) que de incluirse duplicarían esas existencias. No se usa la columna "Total Físico" (falla en varias filas y en el color Isla Flores).</li>
       <li><b>Cobertura:</b> stock actual ÷ venta semanal promedio de noviembre.</li>
     </ul>
   </div>

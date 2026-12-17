@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Análisis SELVAMO — 16 dic 2026</title>
+<meta name="claude:search" content="Reporte semanal SELVAMO ventas e inventario tiendas de regalo 7 hoteles Hoteles de Petén, corte diciembre 2026, pronóstico, reabastecimiento, traslados">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:#2f2a20;background:#f4f1e8;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header{background:linear-gradient(135deg,#1f3318 0%,#3f5e2e 55%,#6b8e4e 100%);color:#f4f1e8;padding:40px 30px 34px;border-radius:0 0 22px 22px}
+header .k{font-size:13px;letter-spacing:3px;opacity:.8;text-transform:uppercase}
+header h1{font-size:30px;margin:6px 0 4px;font-weight:800}
+header .sub{opacity:.9;font-size:14px}
+nav{background:#e9e4d6;border-radius:12px;padding:12px 18px;margin:22px 0;font-size:13.5px;columns:2}
+nav a{color:#3f5e2e;text-decoration:none;display:block;padding:2px 0}
+nav a:hover{text-decoration:underline}
+section{background:#fff;border-radius:14px;padding:24px 26px;margin:18px 0;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+h2{color:#2f4a1e;font-size:21px;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+h2 .n{font-size:12px;background:#6b8e4e;color:#fff;border-radius:6px;padding:2px 8px}
+.lead{color:#6b6350;font-size:14px;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:8px 0 4px}
+.kpi{background:#f4f1e8;border-radius:12px;padding:16px;border-left:4px solid #6b8e4e}
+.kpi .v{font-size:26px;font-weight:800;color:#2f4a1e}
+.kpi .l{font-size:12.5px;color:#6b6350;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #eee}
+th{background:#eef0e6;color:#2f4a1e;font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}
+td.r,th.r{text-align:right}
+tr.crit{background:#fbeaea} tr.warn{background:#fcf4e6}
+.chart{width:100%;height:auto;margin:6px 0}
+.vl{font-size:11px;fill:#3f5e2e;font-weight:700} .ax{font-size:11px;fill:#8a8266}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.callout{border-radius:12px;padding:16px 18px;margin:14px 0;font-size:14px}
+.co-g{background:#edf3e6;border-left:4px solid #6b8e4e}
+.co-o{background:#fdf3e3;border-left:4px solid #c98a2b}
+.co-r{background:#fbeaea;border-left:4px solid #b84b4b}
+.co-b{background:#eaf0f4;border-left:4px solid #4b7fb8}
+.move{background:#f4f1e8;border-radius:10px;padding:14px 16px;margin:10px 0;border-left:4px solid #3f5e2e}
+.move b{color:#2f4a1e}
+.badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:20px;background:#6b8e4e;color:#fff;margin-left:6px}
+.leg{font-size:12.5px;color:#6b6350;display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 0}
+.leg span{display:flex;align-items:center;gap:5px} .leg i{width:14px;height:3px;display:inline-block;border-radius:2px}
+ul{margin:8px 0 8px 20px} li{margin:5px 0;font-size:14px}
+footer{text-align:center;color:#8a8266;font-size:12.5px;margin-top:26px;line-height:1.7}
+@media(max-width:620px){.cols{grid-template-columns:1fr}nav{columns:1}}
+</style></head>
+<body>
+<header>
+<div class="k">🌿 SELVAMO · Hoteles de Petén</div>
+<h1>Análisis de Ventas e Inventario</h1>
+<div class="sub">Corte semanal · Ventas 1–15 diciembre 2026 · Conteo físico 15-12-2026 · Emitido 16-12-2026</div>
+</header>
+<div class="wrap">
+<nav>
+<a href="#resumen">1 · Resumen ejecutivo</a>
+<a href="#pronostico">2 · Pronóstico de cierre</a>
+<a href="#ventas">3 · Ventas por hotel</a>
+<a href="#flujo">4 · Flujo por día</a>
+<a href="#promos">5 · Promociones</a>
+<a href="#inventario">6 · Inventario actual</a>
+<a href="#reab">7 · Reabastecimiento</a>
+<a href="#traslados">8 · Traslados recomendados</a>
+<a href="#criticos">9 · Puntos críticos</a>
+<a href="#baja">10 · Baja rotación</a>
+<a href="#conclu">11 · Conclusiones</a>
+<a href="#metodo">12 · Metodología</a>
+</nav>
+
+<section id="resumen">
+<h2><span class="n">1</span> Resumen ejecutivo</h2>
+<p class="lead">Primera quincena de diciembre. El arranque sigue tranquilo: el ritmo diario va por debajo del récord de noviembre, y la temporada navideña aún no despega en el conteo.</p>
+<div class="kpis">
+<div class="kpi"><div class="v">Q18,020</div><div class="l">Ventas 1–15 dic</div></div>
+<div class="kpi"><div class="v">103</div><div class="l">Unidades vendidas</div></div>
+<div class="kpi"><div class="v">Q1,201</div><div class="l">Ritmo por día</div></div>
+<div class="kpi"><div class="v">88</div><div class="l">Tickets</div></div>
+<div class="kpi"><div class="v">Q205</div><div class="l">Ticket promedio</div></div>
+<div class="kpi"><div class="v">Q1,106</div><div class="l">Piezas en inventario</div></div>
+</div>
+<div class="callout co-o"><b>Lectura rápida:</b> el ritmo de Q1,201/día está ~52% por debajo del de noviembre (Q2,527/día). No es alarma — la primera mitad de diciembre siempre es floja antes del repunte del 15–24. Lo decisivo es si esa semana navideña levanta: el próximo corte ya la tendrá adentro. <b>Casona del Lago sostiene la venta</b> (Q5,985, 33% del total) y es, a la vez, el hotel con menos camisas en stock.</div>
+</section>
+
+<section id="pronostico">
+<h2><span class="n">2</span> Pronóstico de cierre de diciembre</h2>
+<p class="lead">Venta acumulada real (línea sólida) y tres escenarios proyectados a fin de mes según cómo se comporte la semana navideña.</p>
+<svg viewBox="0 0 700 300" class="chart" role="img"><line x1="50" y1="50" x2="650" y2="50" stroke="#e7e0d2"/><text x="44" y="53" class="ax" text-anchor="end">Q58k</text><line x1="50" y1="100" x2="650" y2="100" stroke="#e7e0d2"/><text x="44" y="103" class="ax" text-anchor="end">Q43k</text><line x1="50" y1="150" x2="650" y2="150" stroke="#e7e0d2"/><text x="44" y="153" class="ax" text-anchor="end">Q29k</text><line x1="50" y1="200" x2="650" y2="200" stroke="#e7e0d2"/><text x="44" y="203" class="ax" text-anchor="end">Q14k</text><line x1="50" y1="250" x2="650" y2="250" stroke="#e7e0d2"/><text x="44" y="253" class="ax" text-anchor="end">Q0k</text><text x="50" y="266" class="ax" text-anchor="middle">1</text><text x="130" y="266" class="ax" text-anchor="middle">5</text><text x="230" y="266" class="ax" text-anchor="middle">10</text><text x="330" y="266" class="ax" text-anchor="middle">15</text><text x="430" y="266" class="ax" text-anchor="middle">20</text><text x="530" y="266" class="ax" text-anchor="middle">25</text><text x="650" y="266" class="ax" text-anchor="middle">31</text><line x1="330" y1="50" x2="330" y2="250" stroke="#c9bfa8" stroke-dasharray="3 3"/><text x="330" y="44" class="ax" text-anchor="middle">hoy</text><polyline points="50.0,241.1 70.0,232.8 90.0,227.7 110.0,225.6 130.0,223.1 150.0,219.3 170.0,217.8 190.0,215.5 210.0,212.4 230.0,204.6 250.0,200.1 270.0,196.4 290.0,193.3 310.0,189.6 330.0,188.3" fill="none" stroke="#3f5e2e" stroke-width="2.5"/><polyline points="330.0,188.3 350.0,179.7 370.0,171.0 390.0,162.4 410.0,153.8 430.0,145.1 450.0,136.5 470.0,127.8 490.0,119.2 510.0,110.5 530.0,101.9 550.0,93.2 570.0,84.6 590.0,75.9 610.0,67.3 630.0,58.6 650.0,50.0" fill="none" stroke="#c98a2b" stroke-width="2.5" stroke-dasharray="6 4"/><polyline points="330.0,188.3 350.0,182.0 370.0,175.6 390.0,169.2 410.0,162.8 430.0,156.5 450.0,150.1 470.0,143.7 490.0,137.3 510.0,130.9 530.0,124.6 550.0,118.2 570.0,111.8 590.0,105.4 610.0,99.1 630.0,92.7 650.0,86.3" fill="none" stroke="#6b8e4e" stroke-width="2.5" stroke-dasharray="6 4"/><polyline points="330.0,188.3 350.0,184.2 370.0,180.1 390.0,176.0 410.0,171.9 430.0,167.8 450.0,163.7 470.0,159.6 490.0,155.5 510.0,151.4 530.0,147.2 550.0,143.1 570.0,139.0 590.0,134.9 610.0,130.8 630.0,126.7 650.0,122.6" fill="none" stroke="#9a8c6a" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="650" cy="50" r="3.5" fill="#c98a2b"/><circle cx="650" cy="86" r="3.5" fill="#6b8e4e"/><circle cx="650" cy="123" r="3.5" fill="#9a8c6a"/></svg>
+<div class="leg">
+<span><i style="background:#3f5e2e"></i> Real al 15</span>
+<span><i style="background:#9a8c6a"></i> Base — sigue el ritmo actual · <b>~Q37,000</b></span>
+<span><i style="background:#6b8e4e"></i> Intermedio · <b>~Q48,000</b></span>
+<span><i style="background:#c98a2b"></i> Navidad — resto a ritmo nov · <b>~Q58,000</b></span>
+</div>
+<div class="callout co-b">A medio mes van <b>Q18,020</b>. Para igualar noviembre (Q75,820) diciembre tendría que vender Q57,800 en los 16 días que quedan (Q3,610/día) — triplicar el ritmo actual. Es poco probable; lo realista es cerrar entre <b>Q48k y Q58k</b> si la semana del 20–24 repunta, o cerca de <b>Q37k</b> si diciembre se mantiene igual de flojo.</div>
+</section>
+
+<section id="ventas">
+<h2><span class="n">3</span> Ventas por hotel</h2>
+<p class="lead">Ingreso por punto de venta, 1–15 diciembre.</p>
+<svg viewBox="0 0 680 240" class="chart" role="img"><line x1="46" y1="46" x2="634" y2="46" stroke="#e7e0d2"/><text x="40" y="49" class="ax" text-anchor="end">Q5,985</text><line x1="46" y1="83" x2="634" y2="83" stroke="#e7e0d2"/><text x="40" y="86" class="ax" text-anchor="end">Q4,488</text><line x1="46" y1="120" x2="634" y2="120" stroke="#e7e0d2"/><text x="40" y="123" class="ax" text-anchor="end">Q2,992</text><line x1="46" y1="157" x2="634" y2="157" stroke="#e7e0d2"/><text x="40" y="160" class="ax" text-anchor="end">Q1,496</text><line x1="46" y1="194" x2="634" y2="194" stroke="#e7e0d2"/><text x="40" y="197" class="ax" text-anchor="end">Q0</text><rect x="62" y="46" width="52" height="148" rx="4" fill="#6b8e4e"/><text x="88" y="41" class="vl" text-anchor="middle">Q5,985</text><text x="88" y="209" class="ax" text-anchor="middle">Casona del Lago</text><rect x="146" y="122" width="52" height="72" rx="4" fill="#6b8e4e"/><text x="172" y="117" class="vl" text-anchor="middle">Q2,910</text><text x="172" y="209" class="ax" text-anchor="middle">Casona de la Isla</text><rect x="230" y="137" width="52" height="57" rx="4" fill="#6b8e4e"/><text x="256" y="132" class="vl" text-anchor="middle">Q2,315</text><text x="256" y="209" class="ax" text-anchor="middle">Hotel Petén</text><rect x="314" y="143" width="52" height="51" rx="4" fill="#6b8e4e"/><text x="340" y="138" class="vl" text-anchor="middle">Q2,055</text><text x="340" y="209" class="ax" text-anchor="middle">Casazul</text><rect x="398" y="145" width="52" height="49" rx="4" fill="#6b8e4e"/><text x="424" y="140" class="vl" text-anchor="middle">Q1,990</text><text x="424" y="209" class="ax" text-anchor="middle">Villa del Lago</text><rect x="482" y="152" width="52" height="42" rx="4" fill="#6b8e4e"/><text x="508" y="147" class="vl" text-anchor="middle">Q1,710</text><text x="508" y="209" class="ax" text-anchor="middle">Casa Turquesa</text><rect x="566" y="168" width="52" height="26" rx="4" fill="#6b8e4e"/><text x="592" y="163" class="vl" text-anchor="middle">Q1,055</text><text x="592" y="209" class="ax" text-anchor="middle">El Mesón</text></svg>
+<div class="callout co-g"><b>Casona del Lago manda con claridad:</b> Q5,985, más del doble que el segundo. Le siguen Casona de la Isla (Q2,910) y Hotel Petén (Q2,315). El Mesón cierra la tabla (Q1,055) — normal por su perfil de restaurante.</div>
+</section>
+
+<section id="flujo">
+<h2><span class="n">4</span> Flujo por día de la semana</h2>
+<p class="lead">Ingreso acumulado por día, 1–15 diciembre (muestra parcial de media quincena).</p>
+<svg viewBox="0 0 680 240" class="chart" role="img"><line x1="46" y1="46" x2="634" y2="46" stroke="#e7e0d2"/><text x="40" y="49" class="ax" text-anchor="end">Q3,765</text><line x1="46" y1="83" x2="634" y2="83" stroke="#e7e0d2"/><text x="40" y="86" class="ax" text-anchor="end">Q2,823</text><line x1="46" y1="120" x2="634" y2="120" stroke="#e7e0d2"/><text x="40" y="123" class="ax" text-anchor="end">Q1,882</text><line x1="46" y1="157" x2="634" y2="157" stroke="#e7e0d2"/><text x="40" y="160" class="ax" text-anchor="end">Q941</text><line x1="46" y1="194" x2="634" y2="194" stroke="#e7e0d2"/><text x="40" y="197" class="ax" text-anchor="end">Q0</text><rect x="62" y="135" width="52" height="59" rx="4" fill="#8a9b5a"/><text x="88" y="130" class="vl" text-anchor="middle">Q1,495</text><text x="88" y="209" class="ax" text-anchor="middle">Lun</text><rect x="146" y="51" width="52" height="143" rx="4" fill="#8a9b5a"/><text x="172" y="46" class="vl" text-anchor="middle">Q3,630</text><text x="172" y="209" class="ax" text-anchor="middle">Mar</text><rect x="230" y="62" width="52" height="132" rx="4" fill="#8a9b5a"/><text x="256" y="57" class="vl" text-anchor="middle">Q3,355</text><text x="256" y="209" class="ax" text-anchor="middle">Mié</text><rect x="314" y="46" width="52" height="148" rx="4" fill="#8a9b5a"/><text x="340" y="41" class="vl" text-anchor="middle">Q3,765</text><text x="340" y="209" class="ax" text-anchor="middle">Jue</text><rect x="398" y="118" width="52" height="76" rx="4" fill="#8a9b5a"/><text x="424" y="113" class="vl" text-anchor="middle">Q1,925</text><text x="424" y="209" class="ax" text-anchor="middle">Vie</text><rect x="482" y="123" width="52" height="71" rx="4" fill="#8a9b5a"/><text x="508" y="118" class="vl" text-anchor="middle">Q1,815</text><text x="508" y="209" class="ax" text-anchor="middle">Sáb</text><rect x="566" y="114" width="52" height="80" rx="4" fill="#8a9b5a"/><text x="592" y="109" class="vl" text-anchor="middle">Q2,035</text><text x="592" y="209" class="ax" text-anchor="middle">Dom</text></svg>
+<div class="callout co-o"><b>Ojo con la muestra:</b> con solo media quincena, el patrón sale distinto al de noviembre — esta vez el <b>jueves, martes y miércoles</b> pesaron más que el fin de semana, probablemente por check-ins de grupos puntuales a inicio de mes. Para programar personal/promos me sigo guiando por el patrón de noviembre (fin de semana fuerte) hasta cerrar diciembre completo y confirmar.</div>
+</section>
+
+<section id="promos">
+<h2><span class="n">5</span> Promociones</h2>
+<p class="lead">Seguimiento de tickets con promoción aplicada.</p>
+<div class="callout co-g"><b>Sin promociones registradas este período</b> — ningún ticket PROMO ni venta sin sede en el archivo.</div>
+<div class="callout co-o"><b>Oportunidad navideña:</b> con stock de camisas sobrado en casi todos los puntos (245 unidades, 5 hoteles con 12+ semanas de cobertura) y la ventana del 20–24 por venir, es el momento de activar el <b>2×1 en camisas</b> o un combo camisa + accesorio. Pilotearlo en <b>Casa de la Isla</b> (buen flujo, stock holgado) y medir contra el resto.</div>
+</section>
+
+<section id="inventario">
+<h2><span class="n">6</span> Inventario actual</h2>
+<p class="lead">Conteo físico al 15-12-2026. COC = Bodega Central; el resto, los 7 puntos de venta. Totales recalculados excluyendo filas de subtotal ocultas del archivo.</p>
+<table>
+<tr><th>Producto</th><th class="r">Bodega (COC)</th><th class="r">En hoteles</th><th class="r">Total</th></tr>
+<tr><td>Tank Top</td><td class="r">0</td><td class="r">1</td><td class="r"><b>1</b></td></tr><tr><td>T-Shirt</td><td class="r">0</td><td class="r">245</td><td class="r"><b>245</b></td></tr><tr><td>Crop Top</td><td class="r">0</td><td class="r">41</td><td class="r"><b>41</b></td></tr><tr><td>Crew Neck</td><td class="r">0</td><td class="r">15</td><td class="r"><b>15</b></td></tr><tr><td>Sudadera</td><td class="r">0</td><td class="r">33</td><td class="r"><b>33</b></td></tr><tr><td>Vestido</td><td class="r">0</td><td class="r">0</td><td class="r"><b>0</b></td></tr><tr><td>Camisa de Sol</td><td class="r">0</td><td class="r">1</td><td class="r"><b>1</b></td></tr><tr><td>Calzoneta</td><td class="r">0</td><td class="r">10</td><td class="r"><b>10</b></td></tr><tr><td>Gorra</td><td class="r">0</td><td class="r">134</td><td class="r"><b>134</b></td></tr><tr><td>Sombrero</td><td class="r">0</td><td class="r">39</td><td class="r"><b>39</b></td></tr><tr><td>Bolsa Mediana</td><td class="r">0</td><td class="r">156</td><td class="r"><b>156</b></td></tr><tr><td>Bolsa Redonda</td><td class="r">0</td><td class="r">40</td><td class="r"><b>40</b></td></tr><tr><td>Bolsa Doblable</td><td class="r">0</td><td class="r">77</td><td class="r"><b>77</b></td></tr><tr><td>Lentes de Sol</td><td class="r">0</td><td class="r">149</td><td class="r"><b>149</b></td></tr><tr><td>Imán</td><td class="r">0</td><td class="r">99</td><td class="r"><b>99</b></td></tr><tr><td>Tags Jaguar</td><td class="r">0</td><td class="r">49</td><td class="r"><b>49</b></td></tr><tr><td>Libros ABC</td><td class="r">3</td><td class="r">14</td><td class="r"><b>17</b></td></tr>
+<tr style="border-top:2px solid #3f5e2e"><td><b>TOTAL</b></td><td class="r"><b>3</b></td><td class="r"><b>1,103</b></td><td class="r"><b>1,106</b></td></tr>
+</table>
+<div class="callout co-r"><b>Bodega Central en cero otra vez.</b> COC solo tiene 3 libros ABC — toda la mercadería está en los puntos de venta, sin colchón central. Si un hotel se queda corto en plena Navidad, la única fuente es otro hotel (traslado), no la bodega. Conviene dejar una reserva mínima en COC apenas entre producto nuevo.</div>
+<div class="callout co-o"><b>Lentes de sol concentrados:</b> las 149 unidades están solo en Casona del Lago (47), Casona de la Isla (53) y Petén (49). Villa, Casazul, Turquesa y El Mesón tienen <b>cero</b> — no pueden vender un producto que sí rota (9 vendidos esta quincena). Vale repartir.</div>
+</section>
+
+<section id="reab">
+<h2><span class="n">7</span> Reabastecimiento — cobertura de camisas</h2>
+<p class="lead">Semanas de cobertura por hotel = stock actual ÷ ritmo de venta de camisas (1–15 dic). El producto estrella es la camisa, así que es el que vigilo de cerca.</p>
+<table>
+<tr><th>Hotel</th><th class="r">Vendió (15d)</th><th class="r">/semana</th><th class="r">Stock</th><th class="r">Cobertura</th><th>Estado</th></tr>
+<tr class="crit"><td>Casona del Lago</td><td class="r">17</td><td class="r">7.9</td><td class="r">28</td><td class="r"><b>3.5 sem</b></td><td>🔴 ajustado</td></tr><tr class="ok"><td>Casa Turquesa</td><td class="r">3</td><td class="r">1.4</td><td class="r">22</td><td class="r"><b>15.7 sem</b></td><td>🟢 holgado</td></tr><tr class="ok"><td>Casona de la Isla</td><td class="r">7</td><td class="r">3.3</td><td class="r">43</td><td class="r"><b>13.2 sem</b></td><td>🟢 holgado</td></tr><tr class="ok"><td>Villa del Lago</td><td class="r">6</td><td class="r">2.8</td><td class="r">41</td><td class="r"><b>14.6 sem</b></td><td>🟢 holgado</td></tr><tr class="ok"><td>El Mesón</td><td class="r">4</td><td class="r">1.9</td><td class="r">35</td><td class="r"><b>18.8 sem</b></td><td>🟢 holgado</td></tr><tr class="ok"><td>Casazul</td><td class="r">2</td><td class="r">0.9</td><td class="r">29</td><td class="r"><b>31.1 sem</b></td><td>🟢 holgado</td></tr><tr class="ok"><td>Hotel Petén</td><td class="r">2</td><td class="r">0.9</td><td class="r">47</td><td class="r"><b>50.4 sem</b></td><td>🟢 holgado</td></tr>
+</table>
+<div class="callout co-r"><b>Casona del Lago es el único punto ajustado:</b> vende 7.9 camisas/semana (de lejos el más rápido) pero solo tiene 28 en stock → <b>3.5 semanas de cobertura</b>. Si la Navidad dobla su ritmo, baja a menos de 2 semanas y podría quedarse corto antes del 31. El resto tiene de 13 a 50 semanas — sobra camisa en todos lados menos ahí.</div>
+</section>
+
+<section id="traslados">
+<h2><span class="n">8</span> Traslados recomendados</h2>
+<p class="lead">Movimientos entre puntos para cubrir a Casona del Lago sin comprar producto nuevo (la bodega está vacía).</p>
+<div class="move"><b>🔁 Traslado 1 — Camisas · Hotel Petén → Casona del Lago</b><br>
+<b>20 camisas</b> (prioridad tallas S/M/L, las que más rotan). Petén tiene 47 y vende casi nada (50 semanas de cobertura); Casona del Lago queda en 48 (~6 semanas, cómodo aun con repunte navideño). Petén baja a 27, sigue sobradísimo.</div>
+<div class="move"><b>🔁 Traslado 2 — Lentes de sol · redistribuir a los 4 hoteles en cero</b><br>
+Mover ~<b>10 lentes a cada uno</b> de Villa del Lago, Casazul, Casa Turquesa y El Mesón (≈40 en total), tomándolos de Casona de la Isla (53) y Petén (49). Hoy esos 4 puntos no tienen ni uno y es un producto que rota.</div>
+<div class="callout co-g">Ambos traslados usan stock ocioso de Petén y Casona de la Isla — cero compra, solo logística interna. Ideal ejecutarlos antes del 20 de diciembre.</div>
+</section>
+
+<section id="criticos">
+<h2><span class="n">9</span> Puntos críticos</h2>
+<ul>
+<li><b>Casona del Lago — camisas (3.5 sem):</b> cubrir con el Traslado 1 antes del 20 dic.</li>
+<li><b>Bodega Central en 0:</b> sin colchón para reaccionar; toda reposición depende de traslados entre hoteles.</li>
+<li><b>Lentes en 4 hoteles:</b> cero stock de un producto que vende — se pierde venta por no tener.</li>
+<li><b>Ritmo de diciembre flojo:</b> vigilar el corte del 22–23 dic para confirmar si la semana navideña levantó.</li>
+</ul>
+</section>
+
+<section id="baja">
+<h2><span class="n">10</span> Productos de baja rotación</h2>
+<p class="lead">Mucho stock, poca salida — candidatos a combos/bundles, no a reponer.</p>
+<ul>
+<li><b>Bolsa Mediana (156) y Bolsa Doblable (77):</b> el mayor stock de la tienda; apenas salieron 18 bolsas esta quincena. Empaquetar como regalo con camisa.</li>
+<li><b>Gorras (134) y Sombreros (39):</b> sobrestock clásico; buen gancho para 2×1 o combo.</li>
+<li><b>Camisa de Sol, Calzoneta, Vestido:</b> stock mínimo y casi sin venta — producto de temporada de playa, dejarlo correr sin reponer.</li>
+</ul>
+</section>
+
+<section id="conclu">
+<h2><span class="n">11</span> Conclusiones y acciones</h2>
+<ul>
+<li>📉 <b>Diciembre arranca ~52% más lento que noviembre</b> (Q1,201 vs Q2,527/día). Cierre probable Q48–58k si la semana del 20–24 repunta; ~Q37k si sigue igual.</li>
+<li>🏆 <b>Casona del Lago carga la venta</b> (33% del total) y es el único punto con cobertura de camisas ajustada → Traslado 1 (Petén → C. Lago, 20 camisas) antes del 20.</li>
+<li>🕶️ <b>Repartir lentes</b> a los 4 hoteles en cero (Traslado 2).</li>
+<li>🎁 <b>Activar el 2×1 navideño</b> aprovechando el sobrestock de camisas y bolsas; piloto en Casa de la Isla.</li>
+<li>📦 <b>Dejar reserva en Bodega Central</b> al entrar producto nuevo — hoy está en cero y no hay colchón.</li>
+</ul>
+</section>
+
+<section id="metodo">
+<h2><span class="n">12</span> Metodología y notas de datos</h2>
+<p class="lead" style="margin-bottom:10px">Cómo se construyó este reporte y las salvedades de los datos.</p>
+<ul>
+<li><b>Fuentes:</b> <i>Reporte_Ventas_2026-12-16.xlsx</i> (ventas 1–15 dic) y <i>Selvamo_Conteo_Fisico_Tshir_15-12-26.xlsx</i> (conteo físico al 15-12). El inventario se registra en <b>Seven Suite — módulo de Inventarios</b>.</li>
+<li><b>Inventario — subtotales ocultos:</b> el archivo trae filas de subtotal embebidas tras algunos bloques de ropa (camisas, crop top, crew, sudadera) con nombre/talla/precio en blanco pero celdas por hotel llenas. <b>Se detectan y se excluyen</b> para no duplicar; se valida que el subtotal cuadre con la suma de sus tallas (camisas: 245 ✔).</li>
+<li><b>Total del archivo no confiable:</b> la fila "TOTAL GENERAL" del Excel sub-cuenta (marca 508); el total real recalculado es 1,106 piezas. Se usa el cálculo propio, no la fila del archivo.</li>
+<li><b>Pronóstico:</b> tres escenarios — ritmo actual, intermedio y ritmo de noviembre aplicado a los días restantes. Es un rango, no una cifra única.</li>
+<li><b>Cobertura:</b> stock ÷ ritmo semanal de venta de la quincena. Con media quincena el ritmo es aproximado; se afina con más días.</li>
+<li><b>Metas:</b> sin meta numérica (decisión de dic 2026). Se mide contra noviembre y la tendencia; la meta vs año anterior (+10%) aplicará cuando haya 12 meses de historia.</li>
+</ul>
+</section>
+
+<footer>
+🌿 SELVAMO · Hoteles de Petén · Corporación Petenera de Turismo S.A.<br>
+Departamento de Ventas Digitales · Flores, Petén<br>
+Reporte generado el 16-12-2026 · Datos: ventas 1–15 dic 2026 · Conteo físico 15-12-2026
+</footer>
+</div></body></html>
